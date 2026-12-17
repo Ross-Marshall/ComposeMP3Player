@@ -30,5 +30,13 @@ data class Playlist(
     var customCoverUri: String? = null // New field
 )
 
+data class Genre(
+    val id: Long,
+    val name: String,
+    val tracks: List<AudioFile>
+) {
+    val count: Int get() = tracks.size
+}
+
 data class AlbumItem(val id: Long, val title: String, val artist: String, val songCount: Int)
 data class PlaylistItem(val id: Long, val name: String, val trackCount: Int)
